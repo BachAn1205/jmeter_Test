@@ -1,0 +1,6 @@
+Label,# Samples,Average,Min,Max,Std. Dev.,Error %,Throughput,Received KB/sec,Sent KB/sec,Avg. Bytes
+Trang chu,100,156,53,695,131.65,100.000%,3.39317,1.09,0.39,329.0
+Trang JMeter,10673,55,50,695,17.03,100.000%,178.00497,57.19,22.60,329.0
+Trang Performance Testing,10663,55,51,145,5.36,100.000%,179.95106,57.82,25.13,329.0
+Trang Software Testing,50,55,52,71,2.94,100.000%,1.73461,0.56,0.24,329.0
+TOTAL,21486,56,50,695,16.91,100.000%,358.34487,115.13,47.74,329.0
